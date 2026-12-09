@@ -1,0 +1,59 @@
+---
+title: "Fieldwork"
+title-block-style: none
+---
+
+::: {.eyebrow}
+02 / ECOLOGICAL OBSERVATIONS
+:::
+
+# Linking behaviour to the forest environment
+
+::: {.lead}
+We combine observations of bird behaviour with ecological measurements. I want to be able to relate what birds do to the communities and environmental conditions in which these interactions occur.
+:::
+
+## From SmarTREE to ORNISCOPE
+
+In 2026, we tested our camera-based approach in the Landes de Gascogne forests in south-western France through SmarTREE. We worked across forest environments that differed in structure and management. ORNISCOPE builds on this experience, with its own research objectives and field campaigns planned for 2027 and 2028.
+
+SmarTREE also served as Phase 0 of ORNISCOPE, providing the images needed to develop a bird-detection model suited to experiments with artificial prey, a method widely used in ecology to study predation. We use [MegaDetector](https://megadetector.readthedocs.io/en/latest/userguide.html), a family of animal-detection models also available through the [AddaxAI](https://addaxdatascience.com/addaxai/) platform, as a starting point. We are now using the SmarTREE dataset to train a customised bird-detection model adapted to our camera set-up and experimental conditions.
+
+<div class="landscape-pair">
+<figure class="photo "><img src="assets/forest-woodland.jpg" alt="Panoramic view of a wooded forest stand" loading="lazy"><figcaption>Wooded forest environment · SmarTREE, 2026</figcaption></figure>
+<figure class="photo "><img src="assets/forest-open.jpg" alt="Panoramic view of an open forest environment with low vegetation" loading="lazy"><figcaption>More open forest environment · SmarTREE, 2026</figcaption></figure>
+</div>
+
+## What we measure
+
+::: {.tile-grid}
+::: {.tile .behaviour}
+### Bird behaviour
+We use cameras to observe bird visits and interactions with experimental prey.
+:::
+::: {.tile .community}
+### Bird communities
+We combine field observations and acoustic recordings to obtain complementary information on birds and their activity.
+:::
+::: {.tile .potential}
+### Insect communities
+We sample arthropods to characterise the prey available to insectivorous birds.
+:::
+::: {.tile .outcome}
+### Herbivory and forest context
+We record leaf damage and relevant forest characteristics to relate bird–insect interactions to the wider ecological context.
+:::
+:::
+
+<div class="sampling-pair">
+<figure class="photo "><img src="assets/arthropod.jpg" alt="An arthropod specimen photographed during sampling" loading="lazy"><figcaption>Arthropod sampling · SmarTREE, 2026</figcaption></figure>
+<figure class="photo "><img src="assets/oak-herbivory.jpg" alt="Oak leaves with visible insect feeding damage arranged for assessment" loading="lazy"><figcaption>Leaf herbivory assessment · SmarTREE, 2026</figcaption></figure>
+</div>
+
+## Why combine these observations?
+
+A camera can tell us that a bird visited a branch or interacted with prey. On its own, it cannot tell us whether that behaviour translates into reduced herbivory across a forest. By combining these measurements, I want to examine the links between bird communities, their behaviour and the ecological outcomes of their interactions.
+
+The ORNISCOPE field campaigns are planned for 2027 and 2028. We will document the final sampling protocols and any changes to the design separately from this overview.
+
+[Explore the monitoring technology](technology.qmd)

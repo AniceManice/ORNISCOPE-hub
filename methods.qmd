@@ -1,0 +1,46 @@
+---
+title: "Methods"
+title-block-style: none
+---
+
+::: {.eyebrow}
+04 / REPRODUCIBLE RESEARCH
+:::
+
+# From recordings to ecological observations
+
+::: {.lead}
+I want us to be able to trace every observation used in an ecological analysis back to the original recording and the decisions made during processing.
+:::
+
+::: {.pathway}
+::: {.pathway-step .community}
+**01 · Record**
+
+Retain original data and sampling information.
+:::
+::: {.pathway-step .behaviour}
+**02 · Process**
+
+Identify candidates and check the computational outputs.
+:::
+::: {.pathway-step .outcome}
+**03 · Verify**
+
+Evaluate detections against independent observations before ecological analysis.
+:::
+:::
+
+## Technical and biological validation
+
+We distinguish technical quality control from biological validation. A successful computational run tells us that the data have been processed as intended. It does not tell us how accurately the system detects birds or identifies their behaviour.
+
+We will evaluate automated detections against independent manual annotations before selecting the methods and thresholds used in the ecological analyses. We also need to retain sampling effort, uncertainty and missing observations rather than treat all missing detections as absence.
+
+## Protocols and analysis
+
+I intend to preregister the relevant ecological protocols and analysis plans. I will document the distinction between what we planned, what we did and why we made any changes.
+
+This page is an overview of our approach. Detailed protocols and versioned methods will be linked here after review.
+
+[Data and software](outputs.qmd)

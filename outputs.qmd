@@ -1,0 +1,38 @@
+---
+title: "Data & software"
+title-block-style: none
+---
+
+::: {.eyebrow}
+05 / OPEN RESEARCH
+:::
+
+# Data, software and other research outputs
+
+::: {.lead}
+I want the data and methods we develop to be useful to other researchers, not just to us during the fellowship.
+:::
+
+I maintain a catalogue of the data and other outputs generated or reused in ORNISCOPE. My aim is to make them as FAIR as possible: findable, accessible, interoperable and reusable. This does not mean that all original recordings can or should be made openly available.
+
+## Data catalogue
+
+We work with camera and acoustic recordings, behavioural observations, bird community data, arthropod samples, herbivory measurements and environmental information. I will make reviewed dataset descriptions available here, together with the corresponding repository records and access conditions.
+
+::: {.status-note}
+**Release status**
+
+No dataset records are currently listed here. This page will be updated as individual records are reviewed and approved.
+:::
+
+## Software and hardware
+
+I intend to share the relevant processing and analysis code, monitoring hardware documentation and instructions. Each release will have its own version, documentation and licence, subject to the applicable rights and dependencies.
+
+No software or hardware release is listed here yet.
+
+## Access and reuse
+
+Where possible, I will deposit research outputs in trusted repositories and link to their persistent identifiers. Some material may need temporary restrictions to protect unpublished research, or controlled access because of privacy, third-party rights or sensitive information. I will document the conditions for each release separately.
+
+This website will provide links to the released versions. It is not itself a repository for original research data.

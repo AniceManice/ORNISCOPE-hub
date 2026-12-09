@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+  - index.qmd
+  - research.qmd
+  - fieldwork.qmd
+  - technology.qmd
+  - methods.qmd
+  - outputs.qmd
+  - publications.qmd
+  - people.qmd
+  resources:
+  - assets/**
+website:
+  title: ORNISCOPE
+  navbar:
+    background: '#ffffff'
+    foreground: '#183c34'
+    left:
+    - href: index.qmd
+      text: Home
+    - href: research.qmd
+      text: Research
+    - href: fieldwork.qmd
+      text: Fieldwork
+    - href: technology.qmd
+      text: Technology
+    - href: methods.qmd
+      text: Methods
+    - href: outputs.qmd
+      text: Data & software
+    - href: publications.qmd
+      text: Publications
+    - href: people.qmd
+      text: People & funding
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lang: en-GB
+    page-layout: full
+    grid:
+      body-width: 1120px
+      margin-width: 0px
+      sidebar-width: 0px
+    include-after-body: funding-footer.html
+execute:
+  enabled: false

@@ -1,0 +1,26 @@
+---
+title: "Publications"
+title-block-style: none
+---
+
+::: {.eyebrow}
+06 / SCIENTIFIC OUTPUTS
+:::
+
+# Publications and preregistrations
+
+I will use this page to bring together the scientific outputs from ORNISCOPE and link them to the relevant data, protocols and code wherever possible.
+
+## Papers and preprints
+
+No ORNISCOPE papers or preprints are currently listed here.
+
+## Preregistrations and Registered Reports
+
+I intend to preregister the relevant ecological protocols and analysis plans. Links to the released records will be added here when available.
+
+## Project documentation
+
+Public project documentation, including the Data Management Plan, will be linked here once approved for release.
+
+I will distinguish outputs generated within ORNISCOPE from earlier work and outputs from related projects.

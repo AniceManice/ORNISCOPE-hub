@@ -1,0 +1,39 @@
+---
+title: "Technology"
+title-block-style: none
+---
+
+::: {.eyebrow}
+03 / MONITORING TOOLS
+:::
+
+# Observing interactions at a scale we could not monitor manually
+
+::: {.lead}
+Many interactions between birds and insects are brief and difficult to observe directly in the field. We are developing a monitoring system that allows us to collect repeated observations without an observer having to be present at every tree.
+:::
+
+::: {.media-grid}
+::: {.media-copy}
+## Cameras and acoustics
+
+We use high-frequency camera monitoring to record bird activity and interactions with prey. Acoustic recordings provide complementary information on bird activity and communities. Together with field observations, these data allow us to investigate different aspects of avian insectivory.
+
+:::
+
+<figure class="photo camera-photo"><img src="assets/camera-on-oak.jpg" alt="Prototype camera attached to an oak trunk with a green strap" loading="lazy"><figcaption>Prototype camera deployed on an oak tree · SmarTREE, 2026</figcaption></figure>
+:::
+
+## Automated processing
+
+The amount of material collected by the cameras makes manual screening alone impractical. We use computer vision to identify candidate observations, which can then be checked and interpreted in an ecological context.
+
+A detection is not necessarily a bird, and a bird in an image is not necessarily a predation event. We therefore distinguish automated detections from verified behavioural observations.
+
+## Building on SmarTREE
+
+We started developing and testing the camera-based workflow through SmarTREE in 2026. ORNISCOPE builds on this methodological work. SmarTREE remains a separate research project with its own funding, data provenance and rights. [Read about the support behind SmarTREE](people.qmd).
+
+I want the tools we develop to be useful beyond ORNISCOPE. I intend to make the relevant hardware documentation, software and instructions available once they have been reviewed and the necessary permissions are in place.
+
+[Read about our methods](methods.qmd)

@@ -1,0 +1,32 @@
+---
+title: "Research"
+title-block-style: none
+---
+
+::: {.eyebrow}
+01 / SCIENTIFIC RATIONALE
+:::
+
+# From bird communities to insect predation
+
+::: {.lead}
+I am interested in how biodiversity translates into ecosystem functioning. In ORNISCOPE, I address this question through the interactions between insectivorous birds and their prey in forest ecosystems.
+:::
+
+Birds can contribute to the suppression of herbivorous insects. However, knowing which bird species occur in a forest, how abundant they are and which functional traits they possess does not necessarily tell us how frequently they interact with prey. I want to complement this information with direct observations of behaviour.
+
+## The Functional Insectivory Index
+
+My aim is to develop an index that integrates bird abundance, functional traits and observed predation behaviour. I want to assess whether this combination helps us quantify the contribution of bird communities to insect predation and relate it to ecological measurements of prey availability and herbivory.
+
+The FII is an index under development, not an established or validated measure of pest control. Its final definition and evaluation will be documented as part of the research.
+
+## What I want to understand
+
+- How bird activity and predation vary among forest environments.
+- How community composition, prey availability and observed behaviour relate to insect predation.
+- Whether behaviour-resolved observations improve our understanding of the contribution of birds to herbivore suppression.
+
+I will make the detailed hypotheses, protocols and analysis plans available through the relevant scientific outputs when they are ready for release.
+
+[Explore the fieldwork](fieldwork.qmd)

@@ -1,0 +1,109 @@
+---
+title: "People & funding"
+title-block-style: none
+---
+
+::: {.eyebrow}
+07 / COLLABORATION
+:::
+
+# People, collaboration and funding
+
+::: {.lead}
+ORNISCOPE brings together ecology, informatics and applied physics. I work with colleagues whose expertise complements my own, both at the University of South Bohemia and at INRAE BIOGECO.
+:::
+
+::: {.fellow-profile .community}
+::: {.role-label}
+MSCA POSTDOCTORAL FELLOW
+:::
+
+## Anna Mrázová
+
+University of South Bohemia, Czechia
+
+I am an ecologist working on biodiversity and ecosystem functioning, behavioural ecology and multitrophic interactions. I am particularly interested in how automated biodiversity monitoring can help us understand the interactions through which species contribute to ecosystem functioning. I lead the ecological research and the development of the Functional Insectivory Index within ORNISCOPE.
+:::
+
+## Supervisors and collaborators
+
+::: {.team-grid}
+::: {.team-member .potential}
+::: {.role-label}
+MAIN SUPERVISOR
+:::
+
+### Milan Novák
+
+Department of Informatics, University of South Bohemia
+
+Milan works on applied informatics, computer vision and embedded AI. Within ORNISCOPE, we work together on the development of intelligent monitoring systems, low-power electronics and automated image processing.
+:::
+::: {.team-member .behaviour}
+::: {.role-label}
+CO-SUPERVISOR
+:::
+
+### Ladislav Ptáček
+
+Department of Physics, University of South Bohemia
+
+Lada brings expertise in applied physics, instrumentation, sensor development and signal processing. We work together on the technical development of the monitoring system and its adaptation to field conditions.
+:::
+::: {.team-member .outcome}
+::: {.role-label}
+SECONDMENT SUPERVISOR
+:::
+
+### Bastien Castagneyrol
+
+INRAE BIOGECO, Bordeaux, France
+
+Bastien works on forest ecology, multitrophic interactions and biodiversity and ecosystem functioning. We collaborate on the ecological field experiments and on linking observations of bird behaviour to forest biodiversity and herbivory.
+:::
+:::
+
+## Host institutions
+
+::: {.institution-grid}
+::: {.tile}
+### [University of South Bohemia](https://www.jcu.cz/)
+Host institution · Faculty of Science, České Budějovice, Czechia
+:::
+::: {.tile}
+### INRAE BIOGECO
+Secondment host · [BioDiv team](https://eng-biogeco.hub.inrae.fr/research-teams/biodiv), Bordeaux, France
+:::
+:::
+
+## Funding and acknowledgements
+
+::: {.funding-panel}
+::: {.role-label}
+ORNISCOPE · 2026–2028
+:::
+
+### Marie Skłodowska-Curie Postdoctoral Fellowship
+
+*Quantifying avian pest control: developing the Functional Insectivory Index through a modular multisensory network for monitoring of bird predation.*
+
+ORNISCOPE is funded by the European Union under the Horizon Europe research and innovation programme through a Marie Skłodowska-Curie Postdoctoral Fellowship, grant agreement No. 101264350 (1 August 2026 – 31 July 2028).
+:::
+
+::: {.funding-panel .related-funding}
+::: {.role-label}
+SMARTREE · PRECEDING RESEARCH
+:::
+
+### PEPR FORESTT and British Ecological Society
+
+The development and field testing of the camera-based approach began before ORNISCOPE. SmarTREE received mobility support through the PEPR FORESTT programme (2025 International and overseas mobility call; ANR-24-PEFO-0001). This support enabled the field campaign in France. The British Ecological Society Small Research Grant (SR25/1476) supported the development of the camera-based approach.
+
+These grants supported SmarTREE and its methodological foundations; they are distinct from the MSCA funding for ORNISCOPE.
+
+[Read the SmarTREE mobility report on the PEPR FORESTT website.](https://www.pepr-forestt.fr/appels-a-candidatures/mobilites-internationales-et-ultramarines/retour-de-mobilite-d-anna-mrazova-projet-smartree)
+:::
+
+## Collaboration
+
+I am interested in interdisciplinary collaborations that bring together behavioural ecology, automated biodiversity monitoring, embedded systems, artificial intelligence and algorithm development. My aim is to integrate ecological expertise and technological innovation into a coherent research programme that enables us to collect more precise ecological data, better understand species interactions and quantify ecosystem functioning. I want the methods and tools we develop to work under real field conditions and be useful to other ecologists in their own research.

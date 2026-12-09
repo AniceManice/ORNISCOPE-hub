@@ -1,0 +1,92 @@
+---
+title: "ORNISCOPE"
+title-block-style: none
+---
+
+::: {.hero-grid}
+::: {.hero-copy}
+::: {.eyebrow}
+MSCA POSTDOCTORAL FELLOWSHIP · 2026–2028
+:::
+
+# What do birds actually do?
+
+::: {.lead}
+Through ORNISCOPE, I want to understand how insectivorous birds contribute to the suppression of herbivorous insects in forests. We often know which species are present, but much less about what they actually do.
+:::
+
+::: {.hero-actions}
+[Explore the research](research.qmd){.primary-link} [Meet the team](people.qmd){.secondary-link}
+:::
+:::
+
+<figure class="photo hero-photo"><img src="assets/experimental-prey.jpg" alt="Green artificial caterpillar on a branch in an oak woodland"><figcaption>Experimental prey on an oak branch · SmarTREE, 2026</figcaption></figure>
+:::
+
+::: {.intro-grid}
+::: {.intro-copy}
+## From biodiversity to ecosystem functioning
+
+I combine automated camera monitoring, acoustic recordings and ecological observations to link bird behaviour to ecosystem functioning. My aim is to develop a Functional Insectivory Index (FII) that reflects not only the birds present in a community, but also their realised contribution to insect predation.
+:::
+::: {.project-facts}
+**Host**
+
+University of South Bohemia, Czechia
+
+**Secondment**
+
+INRAE BIOGECO, France
+
+**Fellowship**
+
+August 2026 – July 2028
+:::
+:::
+
+::: {.pathway}
+::: {.pathway-step .community}
+**01 · Biodiversity**
+
+Which birds are present?
+:::
+::: {.pathway-step .behaviour}
+**02 · Behaviour**
+
+How do they interact with prey?
+:::
+::: {.pathway-step .outcome}
+**03 · Function**
+
+What does this mean for herbivore suppression?
+:::
+:::
+
+## Explore the project
+
+::: {.tile-grid .explore-grid}
+::: {.tile .community}
+### [Research](research.qmd)
+The ecological questions behind ORNISCOPE and the development of the FII.
+:::
+::: {.tile .potential}
+### [Fieldwork](fieldwork.qmd)
+How we combine behavioural observations with measurements of bird communities, insects and herbivory.
+:::
+::: {.tile .behaviour}
+### [Technology](technology.qmd)
+Camera-based monitoring, acoustic recordings and the tools we are developing.
+:::
+::: {.tile .function}
+### [Methods](methods.qmd)
+From field recordings to verified observations and reproducible analyses.
+:::
+::: {.tile .outcome}
+### [Data & software](outputs.qmd)
+Where I will make reviewed research outputs available as the project progresses.
+:::
+::: {.tile .potential}
+### [Publications](publications.qmd)
+Papers, preregistrations and other scientific outputs from ORNISCOPE.
+:::
+:::

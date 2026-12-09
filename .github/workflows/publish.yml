@@ -1,0 +1,94 @@
+name: Build and publish ORNISCOPE
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out approved website source
+        uses: actions/checkout@v4
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render website
+        run: quarto render
+      - name: Check rendered website
+        shell: bash
+        run: |
+          python3 - <<'PYTEST'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit, unquote
+          from hashlib import sha256
+
+          root = Path('_site').resolve()
+          pages = ['index', 'research', 'fieldwork', 'technology',
+                   'methods', 'outputs', 'publications', 'people']
+          emblem = root / 'assets/eu-funded-en.png'
+          assert emblem.is_file(), 'EU funding emblem is missing'
+          assert sha256(emblem.read_bytes()).digest() == sha256(Path('assets/eu-funded-en.png').read_bytes()).digest(), 'EU emblem changed during render'
+
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.links = []
+                  self.images = []
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == 'a' and attrs.get('href'):
+                      self.links.append(attrs['href'])
+                  if tag == 'img' and attrs.get('src'):
+                      self.images.append(attrs['src'])
+
+          for name in pages:
+              file = root / (name + '.html')
+              assert file.is_file(), f'Missing page: {name}'
+              html = file.read_text(encoding='utf-8')
+              assert 'funding-footer' in html and '101264350' in html and 'European Research Executive Agency (REA)' in html, f'Missing funding footer: {name}'
+              parser = Page()
+              parser.feed(html)
+              assert any(urlsplit(x).path.endswith('assets/eu-funded-en.png') for x in parser.images), f'Missing emblem on {name}'
+              for link in parser.links + parser.images:
+                  u = urlsplit(link)
+                  if u.scheme or u.netloc or not u.path:
+                      continue
+                  path = unquote(u.path)
+                  if path.startswith('/ORNISCOPE-hub/'):
+                      target = root / path.removeprefix('/ORNISCOPE-hub/')
+                  elif path.startswith('/'):
+                      raise AssertionError(f'Root-relative link incompatible with project Pages URL: {name}: {link}')
+                  else:
+                      target = file.parent / path
+                  assert target.exists(), f'Broken local link: {name}: {link}'
+              print(f'PASS: {name}.html')
+          print('All eight pages, local links, images and funding footer passed.')
+          PYTEST
+      - name: Upload rendered website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
