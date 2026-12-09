@@ -13,7 +13,7 @@ title-block-style: none
 I want the data and methods we develop to be useful to other researchers, not just to us during the fellowship.
 :::
 
-I maintain a catalogue of the data and other outputs generated or reused in ORNISCOPE. My aim is to make them as FAIR as possible: findable, accessible, interoperable and reusable. This does not mean that all original recordings can or should be made openly available.
+I maintain a catalogue of the data and other outputs generated or reused in ORNISCOPE. My aim is to make them as FAIR as possible.
 
 ## Data catalogue
 
