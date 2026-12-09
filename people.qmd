@@ -35,7 +35,7 @@ MAIN SUPERVISOR
 
 ### Milan Novák
 
-Department of Informatics, University of South Bohemia
+Department of Computer Science, University of South Bohemia
 
 Milan works on applied informatics, computer vision and embedded AI. Within ORNISCOPE, we work together on the development of intelligent monitoring systems, low-power electronics and automated image processing.
 :::
